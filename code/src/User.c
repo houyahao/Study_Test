@@ -15,6 +15,7 @@ bit SYS_DischargeFg = 0; //给其他设备充电
 
   xdata uchar SYS_FirstPowerOnCnt = 0;  //首次上电计时
   xdata uchar SYS_FirstPowerOnCnt = 0;  //首次上电计时
+  xdata uchar SYS_FirstPowerOnCnt = 0;  //test1
 
 
 //*****************充电参数****************
